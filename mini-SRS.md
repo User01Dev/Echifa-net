@@ -1,4 +1,4 @@
-# 📘 Mini-SRS  
+
 # EchifaNet – Plateforme de Réservation de Vaccins
 
 ---
